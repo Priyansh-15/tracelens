@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="310" viewBox="0 0 1080 310" role="img">
+<title>Checkout succeeds after a 100 ms timeout, a 40 ms backoff and a 35 ms retry.</title>
+<rect x="0" y="0" width="1080" height="310" rx="16" fill="#0E1726"/>
+<rect x="34" y="28" width="9" height="23" rx="3" fill="#FF9C85"/>
+<text x="57" y="47" font-family="Inter,Arial,sans-serif" font-size="18" fill="#FF9C85" font-weight="700" text-anchor="start">CHECKOUT    /    CALLER TIMELINE</text>
+<text x="1044" y="47" font-family="ui-monospace,Consolas,monospace" font-size="18" fill="#9EADC4" font-weight="400" text-anchor="end">0 – 200 ms</text>
+<path d="M34 74 L1046 74" stroke="#35465F" stroke-width="2" fill="none" />
+<path d="M220 115 L220 275" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="220" y="104" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#9EADC4" font-weight="400" text-anchor="middle">0</text>
+<path d="M420 115 L420 275" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="420" y="104" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#9EADC4" font-weight="400" text-anchor="middle">50</text>
+<path d="M620 115 L620 275" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="620" y="104" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#9EADC4" font-weight="400" text-anchor="middle">100</text>
+<path d="M820 115 L820 275" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="820" y="104" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#9EADC4" font-weight="400" text-anchor="middle">150</text>
+<path d="M1020 115 L1020 275" stroke="#35465F" stroke-width="2" fill="none" />
+<text x="1020" y="104" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#9EADC4" font-weight="400" text-anchor="middle">200</text>
+<text x="34" y="152" font-family="Inter,Arial,sans-serif" font-size="21" fill="#F5F8FF" font-weight="700" text-anchor="start">Checkout</text>
+<rect x="220" y="128" width="800" height="36" rx="6" fill="#65E4BF"/>
+<text x="620" y="152" font-family="Inter,Arial,sans-serif" font-size="17" fill="#0E1726" font-weight="700" text-anchor="middle">200 ms   /   OK</text>
+<text x="34" y="208" font-family="Inter,Arial,sans-serif" font-size="21" fill="#F5F8FF" font-weight="700" text-anchor="start">Reserve</text>
+<rect x="260" y="184" width="400" height="36" rx="6" fill="#FF9C85"/>
+<text x="460" y="208" font-family="Inter,Arial,sans-serif" font-size="17" fill="#0E1726" font-weight="700" text-anchor="middle">100 ms   /   timeout</text>
+<rect x="820" y="184" width="140" height="36" rx="6" fill="#65E4BF"/>
+<text x="890" y="208" font-family="Inter,Arial,sans-serif" font-size="17" fill="#0E1726" font-weight="700" text-anchor="middle">35 ms   /   OK</text>
+<text x="34" y="264" font-family="Inter,Arial,sans-serif" font-size="21" fill="#F5F8FF" font-weight="700" text-anchor="start">Backoff</text>
+<rect x="660" y="240" width="160" height="36" rx="6" fill="#FFD282"/>
+<text x="740" y="264" font-family="Inter,Arial,sans-serif" font-size="17" fill="#0E1726" font-weight="700" text-anchor="middle">40 ms</text>
+</svg>

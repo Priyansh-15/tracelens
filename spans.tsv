@@ -1,0 +1,8 @@
+trace	span	parent	operation	start_ms	end_ms	outcome
+delayed	call-2	api	reserve	150	185	OK
+normal	api		checkout	0	60	OK
+delayed	call-1	api	reserve	10	110	TIMEOUT
+delayed	api		checkout	0	200	OK
+delayed	call-1	api	reserve	10	110	TIMEOUT
+normal	call-1	api	reserve	10	45	OK
+delayed	pause	api	backoff	110	150	WAIT
