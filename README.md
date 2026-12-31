@@ -1,12 +1,20 @@
 # TraceLens
 
+[![TraceLens checks](https://github.com/Priyansh-15/tracelens/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/Priyansh-15/tracelens/actions/workflows/test.yml)
+
+[Start here](START_HERE.md) · [Architecture](ARCHITECTURE.md) · [Requirements and roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
+
 **The checkout succeeded. Where did the extra 140 milliseconds go?**
 
 One checkout took 60 ms. Another took 200 ms. Both callers saw success. TraceLens replays out-of-order spans to show how one timeout and a retry account for the difference.
 
+> **Working now** · Offline Java trace replay
+>
+> **Next build** · [Resolve a late parent without crossing traces](START_HERE.md)
+
 ![A successful 200 ms checkout contains a 100 ms timeout, 40 ms backoff and 35 ms successful retry.](timeline.svg)
 
-[Java implementation](TraceLens.java) · [Input spans](spans.tsv) · [Replay model](BLUEPRINT.md) · [Roadmap](ROADMAP.md)
+[Java implementation](TraceLens.java) · [Input spans](spans.tsv) · [Replay model](BLUEPRINT.md)
 
 ## Replay two requests
 

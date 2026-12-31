@@ -38,8 +38,24 @@ public final class TraceLensTest {
         }
     }
 
+    static void checkLateParentInBatch() throws IOException {
+        String child = "A\tchild\tapi\tcall\t5\t15\tOK\n";
+        String unrelated = "B\tapi\t\tcheckout\t0\t20\tOK\n";
+        String parent = "A\tapi\t\tcheckout\t0\t20\tOK\n";
+        try {
+            parse(child + unrelated);
+            throw new AssertionError("Trace B repaired a missing edge in A");
+        } catch (IllegalArgumentException expected) {
+            if (!expected.getMessage().startsWith("Trace A: Missing parent")) throw expected;
+        }
+        var late = parse(child + unrelated + parent);
+        var early = parse(parent + unrelated + child);
+        if (!late.equals(early) || late.size() != 5) throw new AssertionError(late);
+    }
+
     public static void main(String[] args) throws IOException {
         checkImport();
+        checkLateParentInBatch();
         var data = new ArrayList<>(TraceLens.incident());
         var baseline = TraceLens.replay(data);
         if (baseline.size() != 4 || !baseline.get(1).contains("TIMEOUT")
